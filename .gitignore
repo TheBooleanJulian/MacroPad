@@ -2,3 +2,5 @@ bin/
 obj/
 debug.log
 *.user
+# Google Drive / Windows folder metadata, never commit
+desktop.ini
